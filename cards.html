@@ -6,7 +6,7 @@
     <title>Education</title>
     <link rel="stylesheet" href="style.css">
     <style>
-        #block{
+        .block{
         box-shadow: 0 0 10px rgba(0,0,0,0.2);
         width: 400px;
         height: 220px;
@@ -16,32 +16,46 @@
         margin: 20px;
         border-radius: 10px;
         }
+        main{
+            flex: 1;
+        }
+        body{
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            margin: 0;
+        }
     </style>
 </head>
 <body>
-    <h1 align="center">Education Details</h1>
-    <div id="block">
+    <header>
+        <a href="index.html">Back to HomePage</a>
+        <h1 align="center">Education Details</h1>
+    </header>
+    <main>
+    <div class="block">
         <h2>10th class</h2>
         <p><strong>School:</strong> Sree Vidya High School, Andhra Pradesh</p>
         <p><strong>Percentage:</strong> 95.5%</p>
         <p><strong>Batch:</strong> 2020</p>
     </div>
-    <div id="block">
+    <div class="block">
         <h2>Intermediate</h2>
         <p><strong>College:</strong> Sri Akshara Junior College, Andhra Pradesh</p>
         <p><strong>Percentage:</strong> 91.5%</p>
         <p><strong>Batch:</strong> 2020-2022</p>
     </div>
-    <div id="block">
+    <div class="block">
         <h2>B.Tech</h2>
         <p><strong>College:</strong> Seshadri Rao Gudlavalleru Engineering College, Andhra Pradesh</p>
         <p><strong>CGPA:</strong> 8.23</p>
         <p><strong>Batch:</strong> 2022-2026</p>
     </div>
-</body>
-<footer align="center">
-    <p>&copy;yaswanthdongara</p>
-    <a href="https://www.instagram.com/yaswanth.bin/" target="_blank">instagram </a><br>
-    <a href="https://github.com/yaswanth-553" target="_blank">github</a>
+    </main>
+    <footer align="center">
+        <p>&copy;yaswanthdongara</p>
+        <a href="https://www.instagram.com/yaswanth.bin/" target="_blank">instagram </a><br>
+        <a href="https://github.com/yaswanth-553" target="_blank">github</a>
 </footer>
+</body>
 </html>
