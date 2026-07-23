@@ -6,7 +6,7 @@ html,body{
     display: flex;
     flex-direction: column;
     margin: 0;
-    background-image: url("arc_reactor.png");
+    background-image: url("images/gta.webp");
     background-size:contain;
     background-position: center;
     background-repeat: no-repeat;
@@ -34,8 +34,8 @@ a:visited{
 .logo{
     position: absolute;
     top: 7px;
-    right: 90px;
+    right: 220px;
 
-    width: 300px;      /* Adjust size */
+    width: 250px;      /* Adjust size */
     height: auto;
 }
