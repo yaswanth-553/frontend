@@ -31,3 +31,11 @@ a:visited{
     font-weight:bold;
     color: springgreen;
 }
+.logo{
+    position: absolute;
+    top: 7px;
+    right: 90px;
+
+    width: 300px;      /* Adjust size */
+    height: auto;
+}
